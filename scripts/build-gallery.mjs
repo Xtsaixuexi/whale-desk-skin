@@ -4,7 +4,7 @@ import {scenes} from './preview-scenes.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const write=(file,text)=>fs.writeFile(root+file,text);
 const groups=[...new Set(scenes.map(s=>s.group))];
-const art=JSON.parse(await fs.readFile(root+'skins/whale-desk/ARTWORK.json','utf8')).images.filter(x=>!['desk-home','watercolor-vignette'].includes(x.id)).filter(x=>x.path.includes('diy-generated'));
+const art=[{id:"home"}, ...JSON.parse(await fs.readFile(root+'skins/whale-desk/ARTWORK.json','utf8')).images.filter(x=>!['desk-home','watercolor-vignette'].includes(x.id)).filter(x=>x.path.includes('diy-generated'))];
 let md='# 组件与配图\n\n[返回首页](../README.md) · [离线画廊](gallery.html) · [功能对照](PARITY.md) · [验证状态](TESTING.md)\n\n完整展示包含 **6 张界面预览、40 类组件 × 浅深两色共 80 张预览、14 张独立配图**。栏目与上游组件文件名逐项对齐，额外补齐了上游四个仅有浅色预览的深色版本。\n\n界面与组件图片由随包 CSS 加文档示例布局渲染，使用虚构数据，并非 DSH 实机截图。菜单与面板仅展示静态外观，示例 DOM 不保证与每个宿主版本完全一致；这些图片不能证明交互无 bug。配图是现有素材的原像素导出。\n\n## 导览\n\n';
 for(const group of groups)md+=`- **${group}**：${scenes.filter(s=>s.group===group).map(s=>`[${s.title}](#${s.id})`).join(' · ')}\n`;
 md+='\n## 全界面\n\n';

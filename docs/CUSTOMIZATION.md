@@ -110,7 +110,7 @@ node scripts/configure.mjs --config "$env:USERPROFILE\Downloads\whale-desk.confi
 
 工具会替换 `patches.css` 末尾的个人 DIY 标记段，并写入 `whale-desk.config.json`。每次先把旧 `patches.css` 和当时存在的配置 JSON 放入 `.whale-desk-backups` 下的新备份目录。重复应用会替换上一次 DIY 段，不会无限叠加。
 
-它不修改 `DESK-OVERRIDES.css`、素材源文件、宿主程序、账户、会话或宠物包。`preview/desk.png` 和 GitHub 图册也不会随个人换图自动更新。
+它不修改 `DESK-OVERRIDES.css`、素材源文件、宿主程序、账户、会话或宠物包。列表中的静态预览 和 GitHub 图册也不会随个人换图自动更新。
 
 ## 可直接使用的示例
 

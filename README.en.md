@@ -6,7 +6,9 @@
 
 ## Current release and native captures
 
-Current skin version: **1.1.3**. Author Xtsaixuexi states that the permissions required to use and publicly redistribute the skin, illustrations and characters in this project have been obtained. The author maintains the project and permission records and handles verification directly with the market maintainers. [Author declaration and credits](skins/whale-desk/NOTICE). [Market submission #106](https://github.com/zhu1090093659/dsh-skins/pull/106) records the separate review status. This repository is public. [CI and installation candidates](docs/CI-CD.md).
+Whale Desk **1.1.3** · [Market submissions](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc) · [CI and installation candidates](docs/CI-CD.md)
+
+Whale Desk is an unofficial fan work for personal, non-commercial use only. It is unaffiliated with the DSH skin market repository and DeepSeek. Character rights remain with their respective creators, 上善 (original Whale-chan design) and ZipZipPipe (maid redesign). Contributor and maintainer Xtsaixuexi assumes copyright and compliance responsibility. The market repository provides distribution only.
 
 | Light after user restart | Dark after original-path restart |
 | --- | --- |
@@ -70,4 +72,4 @@ Desktop pets are separate DSH packages and are not bundled here or in the upstre
 
 ## Credits and license
 
-Software and documentation: [MIT](LICENSE), preserving upstream attribution. Fonts retain their SIL OFL licenses. Bundled illustrations and character art are for personal, non-commercial use only. See the author permission statement in NOTICE. This is unofficial fan work, not official DeepSeek art. See [NOTICE](skins/whale-desk/NOTICE), [artwork scope](LICENSE-ARTWORK) and [provenance](skins/whale-desk/ARTWORK.json).
+Software and documentation: [MIT](LICENSE), preserving upstream attribution. Fonts retain their SIL OFL licenses. Bundled illustrations and character art are for personal, non-commercial use only. This is unofficial fan work, not official DeepSeek art. See [NOTICE](skins/whale-desk/NOTICE), [artwork scope](LICENSE-ARTWORK) and [provenance](skins/whale-desk/ARTWORK.json).

@@ -1,4 +1,5 @@
-// Documentation fixtures only: fictional content, no host API and no executable actions.
+import { readFileSync } from 'node:fs';
+export const skinVersion = JSON.parse(readFileSync(new URL('../skins/whale-desk/skin.json', import.meta.url), 'utf8')).version;
 export const A = '/skins/whale-desk/assets/';
 const img=(file,cls='art')=>`<img class="${cls}" src="${A}${file}" alt="">`;
 const button=(s,cls='')=>`<button class="${cls}">${s}</button>`;
@@ -63,8 +64,8 @@ export const scenes = [
  ['stats','会话统计与上下文','文件与工作工具',()=>`<div class="metric-panels">${card('用时',row('模型','12 秒')+row('工具','4 秒'))}${card('Token',row('输入','1,024')+row('输出','512'))}${card('上下文',row('当前占用','8%')+'<div class="progress"><i></i></div>')}</div><p class="muted">仅为示例数据</p>`],
  ['remote-book','远程访问面板','专用窗口与设置',remote],
  ['session-preview','归档会话预览','专用窗口与设置',()=>card('归档会话预览',row('会话','周末的灵感清单')+row('归档日期','2026-10-21')+'<hr><div class="cJsG2q_bubble">帮我留下这周最喜欢的三个想法。</div><p>先记录下来，等下一次慢慢展开。</p>','yoSR5W_modal')],
- ['update-tip','更新入口与下载提示','专用窗口与设置',()=>card('有一个新版本可以看看',row('Whale Desk','v1.1.2')+'<div class="progress"><i style="width:62%"></i></div><p class="muted">下载进度 62% · 静态示例</p>'+button('查看更新'))],
+ ['update-tip','更新入口与下载提示','专用窗口与设置',()=>card('有一个新版本可以看看',row('Whale Desk','v'+skinVersion)+'<div class="progress"><i style="width:62%"></i></div><p class="muted">下载进度 62% · 静态示例</p>'+button('查看更新'))],
  ['settings-account','设置 · 账号与余额','专用窗口与设置',()=>settings('account')],
  ['settings-usage','设置 · 使用统计','专用窗口与设置',()=>settings('usage')]
 ].map(([id,title,group,render])=>({id,title,group,render}));
-export function documentHtml(content,title,theme,{full=false}={}){return `<!doctype html><html lang="zh-CN" data-dsh-skin="whale-desk"><head><meta charset="utf-8"><link rel="stylesheet" href="/scripts/preview-layout.css"><link rel="stylesheet" href="/skins/whale-desk/skin.css"><link rel="stylesheet" href="/skins/whale-desk/patches.css"><title>${title}</title></head><body ${theme==='dark'?'data-ds-dark-theme="true"':''} class="${full?'full-preview':'component-preview'}"><div class="documentation-label"><span>WHALE DESK · ${theme==='dark'?'晚灯 / DARK':'日光 / LIGHT'}</span><span>${full?'静态界面预览':'静态组件预览'} · 虚构示例数据</span></div>${full?content:`<header class="documentation-heading"><h1>${title}</h1><p>奶油暖木 · 水彩鲸伴 · 紫粉柔字</p></header><div class="component-stage" data-conversation-region="chat"><div class="component-content">${content}</div></div>`}<footer class="documentation-footer">Whale Desk 1.1.2 · CSS 展示，不代表完整实机回归</footer></body></html>`;}
+export function documentHtml(content,title,theme,{full=false}={}){return `<!doctype html><html lang="zh-CN" data-dsh-skin="whale-desk"><head><meta charset="utf-8"><link rel="stylesheet" href="/scripts/preview-layout.css"><link rel="stylesheet" href="/skins/whale-desk/skin.css"><link rel="stylesheet" href="/skins/whale-desk/patches.css"><title>${title}</title></head><body ${theme==='dark'?'data-ds-dark-theme="true"':''} class="${full?'full-preview':'component-preview'}"><div class="documentation-label"><span>WHALE DESK · ${theme==='dark'?'晚灯 / DARK':'日光 / LIGHT'}</span><span>${full?'静态界面预览':'静态组件预览'} · 虚构示例数据</span></div>${full?content:`<header class="documentation-heading"><h1>${title}</h1><p>奶油暖木 · 水彩鲸伴 · 紫粉柔字</p></header><div class="component-stage" data-conversation-region="chat"><div class="component-content">${content}</div></div>`}<footer class="documentation-footer">Whale Desk ${skinVersion} · CSS 展示，不代表完整实机回归</footer></body></html>`;}

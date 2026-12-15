@@ -6,27 +6,22 @@ The author confirms this is their own derivative project, based on DIY Journal
 New wallpaper and watercolor vignette: OpenAI image generation, 2026-10-21.
 New cream/wood/mauve palette, vector materials, typography and offline configuration tools.
 Original illustration pixels are retained; their SVG framing and UI colours were adapted.
-The home illustration is replaced by assets/desk/home.png; the upstream home remains as an unused reference asset.
-This package uses CSS and native state selectors. No client hooks or application-binary patches are registered.
-Local pet packages and user/account settings are not included.
-AUTHOR PERMISSION STATEMENT / 作者授权声明（2026-11-18）
-作者 Xtsaixuexi 声明，已取得本项目所用皮肤、配图及角色的相关使用与公开再分发授权；由作者负责项目维护、授权记录管理，并直接与维护者对接核验事项。
-Author Xtsaixuexi states that the permissions required to use and publicly redistribute the skin, illustrations and characters in this project have been obtained. The author maintains the project and permission records and handles verification directly with the market maintainers.
-Alphazerolan 为作者团队成员，作者确认已获准使用其皮肤及配图。
-The author confirms permission from team member Alphazerolan for the skin and illustrations.
-本节记录作者声明，来源署名与各项许可的适用范围照常保留；市场审核由维护者独立进行。
-This section records the author's declaration. Source credits and individual license terms remain applicable; market review is a separate maintainer decision.
+The home illustration is assets/desk/home.png. The skin uses CSS and native
+state selectors. No executable hooks, local pets or account data are included.
 
-The following upstream attribution is preserved from commit e68820404ee7183b0f9b15d7dd444b9f48e03071.
+FAN WORK AND RESPONSIBILITY / 同人作品与责任
 
-DIY Journal / DIY 手账本 1.14.1
+鲸伴 · 水彩小书桌是非官方同人二创，仅供个人非商业使用，与 DSH 皮肤市场仓库及 DeepSeek 官方无关。角色权利归原权利人所有，鲸鱼娘原始设计归上善，女仆再设计归 ZipZipPipe。版权与合规责任由贡献者承担，本仓库仅作分发。贡献者及维护者为 Xtsaixuexi。
 
-ILLUSTRATIONS / 插画
-The 14 Whale-chan illustrations were generated with ChatGPT (OpenAI image generation)
-on 2026-10-21. Each location used an independent theme and prompt. Their source is
-ChatGPT generation, not a download from the reference video. Generated images are
-embedded in assets/diy-generated/*.svg. See ARTWORK.json for hashes and themes.
-14 张鲸鱼娘配图均由 ChatGPT 生成，按位置使用独立主题与提示词。
+Whale Desk is an unofficial fan work for personal, non-commercial use only. It is unaffiliated with the DSH skin market repository and DeepSeek. Character rights remain with their respective creators, 上善 (original Whale-chan design) and ZipZipPipe (maid redesign). Contributor and maintainer Xtsaixuexi assumes copyright and compliance responsibility. The market repository provides distribution only.
+
+UPSTREAM CREDITS / 上游署名
+DIY Journal 1.14.1 by Alphazerolan, commit e68820404ee7183b0f9b15d7dd444b9f48e03071.
+The upstream collection contains 14 illustrations generated with ChatGPT on
+2026-10-21. This package retains 13 in assets/diy-generated/ and uses a new
+watercolor desk for the home screen. See ARTWORK.json for sources and hashes.
+上游共 14 张主题插画，本包沿用其中 13 张，首页使用新绘制的水彩书桌。
+配图来源、文件路径与哈希见 ARTWORK.json。
 
 CHARACTER ATTRIBUTION / 角色署名
 Character / 角色：DeepSeek 鲸鱼娘（大肥鱼）/ Whale-chan，蓝发女仆二创形象。
@@ -53,12 +48,6 @@ https://github.com/Small-tailqwq/dsh-deep-whale/blob/main/maid-atelier/NOTICE
 形象参考 / Visual reference:
 https://www.bilibili.com/video/BV16qhJ6qEHG/
 
-本项目为非官方二创，角色设计权利归相应创作者。以上署名依据公开资料整理；
-本项目授权事项见上方作者声明。ChatGPT 生成不代表 DeepSeek 官方授权。
-This is an unofficial fan work; character-design rights remain with their
-respective creators. Credits follow public attribution records. For this project's permission declaration, see the author statement above.
-ChatGPT generation does not imply official DeepSeek authorization.
-
 DECORATIVE ASSETS / 装饰素材
 Paper, tape, frames, doodles and hand-lettered headings are project-created SVGs or
 ChatGPT-generated raster decorations, some manually arranged or refined. They are
@@ -75,16 +64,9 @@ Long Cang: Copyright 2018 The Long Cang Project Authors; SIL Open Font License 1
 https://github.com/googlefonts/longcang
 Full license: assets/LongCang-OFL-v215.txt
 
-LICENSE SCOPE / 授权范围
-本皮肤随附的插画及角色画面仅限个人非商业使用；角色及其他第三方权利仍归相应权利人，本声明不授予第三方权利或官方授权。
-The illustrations and character artwork bundled with this skin are for personal, non-commercial use only. Character and other third-party rights remain with their respective holders; this notice grants no third-party rights or official authorization.
-
-Project-authored code is MIT licensed. The contributor permits redistribution of
-project-created decorations and generated outputs to the extent of their rights,
-subject to the personal, non-commercial restriction on illustrations and character artwork;
-this does not grant rights belonging to character creators, font authors or brands.
-Third-party rights and font licenses remain applicable. The author handles project permission matters and maintainer review correspondence.
-
-CONTRIBUTOR RESPONSIBILITY / 贡献者责任
-本项目的版权与来源声明由贡献者 Xtsaixuexi 负责提供、核验与更正；不将素材授权责任转移给皮肤市场维护者。具体使用范围以相关权利人的许可为准。
-Contributor Xtsaixuexi is responsible for supplying, verifying and correcting copyright and provenance statements for this submission; these responsibilities are not transferred to the skin-market maintainers. The applicable scope remains governed by the relevant rights holders' permissions.
+LICENSE SCOPE / 许可范围
+代码和文档适用 MIT 许可。角色、插画、字体与商标各自保留原有权利。
+署名、生成方式和截图均不授予第三方角色或插画的再分发权。
+The MIT license covers project code and documentation. Artwork, characters,
+fonts and trademarks retain their respective terms. Credits, image generation
+and screenshots confer no redistribution rights in third-party artwork or characters.

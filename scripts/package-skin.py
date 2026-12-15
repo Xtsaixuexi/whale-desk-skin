@@ -93,7 +93,7 @@ def main():
     report = {'kind': 'installation-candidate-not-market-approval', 'version': manifest['version'],
               'sourceCommit': revision, 'workingTreeDirty': dirty,
               'archive': archive.name, 'archiveSha256': sha(archive.read_bytes()),
-              'characterPermission': 'Author Xtsaixuexi declares required use and redistribution permissions obtained; see NOTICE for author responsibility and applicable license scope',
+              'characterPermission': 'Unofficial fan work for personal, non-commercial use only. Character rights remain with 上善 and ZipZipPipe. See NOTICE and LICENSE-ARTWORK.',
               'files': [{'path': k, 'bytes': len(v), 'sha256': sha(v)} for k, v in sorted(entries.items())]}
     metadata = out / 'package-manifest.json'
     metadata.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')

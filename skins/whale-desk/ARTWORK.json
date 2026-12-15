@@ -5,15 +5,6 @@
   "reference": "https://www.bilibili.com/video/BV16qhJ6qEHG/",
   "images": [
     {
-      "id": "home",
-      "region": "主界面",
-      "theme": "云海里的鲸鱼娘",
-      "sha256": "9bbddbbe67d5a9a732441ec1ec5c3f614e65c2f88a55a52d9af03e2f1c2e50a6",
-      "path": "assets/diy-generated/home.svg",
-      "packagedSha256": "b7bf192abb3a51da7446505e2800606baff7fe63db58461d16379d4638a90b02",
-      "status": "retained-reference-not-active-home"
-    },
-    {
       "id": "account",
       "region": "设置-账号与余额",
       "theme": "鲸鱼存钱罐",

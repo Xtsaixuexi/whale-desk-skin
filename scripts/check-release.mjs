@@ -46,7 +46,7 @@ for (const file of files) {
 for (const name of ['README.md', 'README.en.md', 'INSTALL.md', 'LICENSE', 'LICENSE-ARTWORK', 'CHANGELOG.md', 'CONTRIBUTING.md', 'docs/PARITY.md', 'docs/COMPONENTS.md', 'docs/TESTING.md', 'tools/editor.html', 'skins/whale-desk/NOTICE', 'skins/whale-desk/ARTWORK.json']) reference(path.join(root, 'check'), name);
 const hash = data => crypto.createHash('sha256').update(data).digest('hex');
 const art = JSON.parse(fs.readFileSync(path.join(skin, 'ARTWORK.json'), 'utf8'));
-if (art.images.length !== 14 || art.customImages.length !== 2) failures.push('Expected 14 inherited illustrations and two custom assets');
+if (art.images.length !== 13 || art.customImages.length !== 2) failures.push('Expected 13 inherited illustrations and two custom assets');
 for (const item of [...art.images, ...art.customImages]) {
   reference(path.join(skin, 'ARTWORK.json'), item.path);
   const file = path.join(skin, item.path);
@@ -58,11 +58,17 @@ for (const item of [...art.images, ...art.customImages]) {
     if (!images.length || hash(images[0]) !== item.sha256) failures.push('Inherited image pixels changed: ' + item.path);
   }
 }
+for (const name of ['NOTICE', 'LICENSE-ARTWORK', 'README.md', 'README.zh.md']) {
+  const terms = fs.readFileSync(path.join(skin, name), 'utf8');
+  for (const phrase of ['上善', 'ZipZipPipe', '版权与合规责任由贡献者承担，本仓库仅作分发', /非官方同人二创|unofficial fan work/i, /仅供个人非商业使用|personal, non-commercial use only/i]) {
+    if (!terms.match(phrase)) failures.push(name + ': missing fan-work terms: ' + phrase);
+  }
+  if (/已取得.{0,60}再分发授权|再分发授权已取得|permissions required to use and publicly redistribute|unresolved\s+redistribution clearance|参考角色尚未核实/i.test(terms)) failures.push(name + ': conflicting rights statement');
+}
 const patch = fs.readFileSync(path.join(skin, 'patches.css'), 'utf8');
 if (patch.includes('/* WHALE DESK DIY START */')) failures.push('Personal DIY content is present. Save your config and run configure.mjs --reset before publishing.');
 const override = fs.readFileSync(path.join(skin, 'DESK-OVERRIDES.css'), 'utf8').trim();
 if (!patch.trimEnd().endsWith(override)) failures.push('Finishing layer differs: run scripts/sync-overrides.mjs');
-if (hash(fs.readFileSync(path.join(skin, 'preview/desk.png'))) !== hash(fs.readFileSync(path.join(skin, 'assets/desk/home.png')))) failures.push('Catalog art must match documented wallpaper preview');
 globalThis.WhaleDeskConfig.normalize({});
 for (const font of ['assets/LXGWWenKai-Medium.ttf', 'assets/LongCang-Regular-v215.ttf', 'assets/LXGWWenKai-OFL.txt', 'assets/LongCang-OFL-v215.txt']) reference(manifestPath, font);
 const previewManifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/PREVIEW-MANIFEST.json'), 'utf8'));
@@ -83,4 +89,4 @@ for (const item of previewFiles) {
 }
 const largest = files.map(file => ({ path: rel(file), bytes: fs.statSync(file).size })).sort((a, b) => b.bytes - a.bytes)[0];
 if (failures.length) { console.error(failures.join('\n')); process.exitCode = 1; }
-else console.log(JSON.stringify({ status: 'PASS', scope: 'skin release, tools and docs; excludes independent extras applications', version: manifest.version, files: files.length, localReferences: references, artworkHashes: artHashes, embeddedRasterHashes: 14, previewHashes: previewFiles.length, componentCategories: categories.size, largestFile: largest, runtimeRegression: 'limited native smoke checks and 44 isolated browser cases per pipeline; see docs/TESTING.md' }, null, 2));
+else console.log(JSON.stringify({ status: 'PASS', scope: 'skin release, tools and docs; excludes independent extras applications', version: manifest.version, files: files.length, localReferences: references, artworkHashes: artHashes, embeddedRasterHashes: art.images.filter(x => x.packagedSha256).length, previewHashes: previewFiles.length, componentCategories: categories.size, largestFile: largest, runtimeRegression: 'limited native smoke checks and 44 isolated browser cases per pipeline; see docs/TESTING.md' }, null, 2));

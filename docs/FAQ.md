@@ -8,7 +8,7 @@
 
 ### 下载后怎么还是只有一张背景图？
 
-1.1.2 的皮肤列表使用 `preview/light.jpg` 和 `preview/dark.jpg`；旧版 `preview/desk.png` 只是背景原图。完整展示在 [COMPONENTS.md](COMPONENTS.md)、`docs/components`、`docs/artwork` 和 `evidence` 中。旧的 v1.1.1 Release 仓库 ZIP 保留首次发布内容；要拿到后来增加的 100 张图片和新手册，请下载 [当前完整仓库](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip)。
+1.1.3 的皮肤列表使用 `preview/light.jpg` 和 `preview/dark.jpg`；背景原图位于 `assets/desk/home.png`。完整展示在 [COMPONENTS.md](COMPONENTS.md)、`docs/components`、`docs/artwork` 和 `evidence` 中。旧的 v1.1.1 Release 仓库 ZIP 保留首次发布内容；要拿到后来增加的 100 张图片和新手册，请下载 [当前完整仓库](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip)。
 
 ### GitHub 上点击 HTML 为什么只看到代码？
 
@@ -70,7 +70,7 @@ GitHub 文件页面主要展示源代码。下载并完整解压仓库后，在�
 
 ### 为什么皮肤列表预览图没跟着我的 DIY 更新？
 
-配置工具改的是 CSS 覆盖段和个人 JSON，不改 `preview/desk.png`。列表预览、文档示例与实际应用的自定义背景是三个不同来源。看到旧预览图不能单独证明 DIY 失败。
+配置工具改的是 CSS 覆盖段和个人 JSON，不改 列表中的静态预览。列表预览、文档示例与实际应用的自定义背景是三个不同来源。看到旧预览图不能单独证明 DIY 失败。
 
 ## 画面、桌宠与兼容性
 

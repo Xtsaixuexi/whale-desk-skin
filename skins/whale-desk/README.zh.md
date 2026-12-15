@@ -19,15 +19,11 @@ Whale Desk 1.1.3 是 DSH 的非官方水彩小书桌皮肤，基于 Alphazerolan
 本包仅包含 CSS、字体和素材，不注册可执行钩子。桌宠由独立的 DSH
 宠物插件管理，本包不含桌宠动画，也不是 DeepSeek 手机 App 主题。
 
-## 实机效果与投稿状态
+## 同人作品与使用范围
 
-作者 Xtsaixuexi 声明，已取得本项目所用皮肤、配图及角色的相关使用与公开再分发授权；由作者负责项目维护、授权记录管理，并直接与维护者对接核验事项。 见 [NOTICE](NOTICE)。[投稿 #106](https://github.com/zhu1090093659/dsh-skins/pull/106) 记录市场审核进度。
+鲸伴 · 水彩小书桌是非官方同人二创，仅供个人非商业使用，与 DSH 皮肤市场仓库及 DeepSeek 官方无关。角色权利归原权利人所有，鲸鱼娘原始设计归上善，女仆再设计归 ZipZipPipe。版权与合规责任由贡献者承担，本仓库仅作分发。贡献者及维护者为 Xtsaixuexi。
 
-| 浅色实机 | 深色实机 |
-| --- | --- |
-| ![浅色](preview/native-chat-light.jpg) | ![深色](preview/native-chat-dark.jpg) |
-
-1.1.3 原生窗口，关闭桌宠并收起账户/历史会话侧栏后直接保存，未修图。完整范围见[测试记录](TESTING.md)。
+[实机截图](https://github.com/Xtsaixuexi/whale-desk-skin/tree/main/evidence/native/review-20261117)包含浅色和深色首页及聊天页。截图时已关闭桌宠并收起个人侧栏。
 
 ## 预览与验证
 
@@ -47,16 +43,14 @@ JSON 应用工具、详细说明书与组件图册。维护者修改 `DESK-OVERR
 
 代码许可见 [LICENSE](LICENSE)，插画范围见 [LICENSE-ARTWORK](LICENSE-ARTWORK)。
 角色、字体及上游署名见 [NOTICE](NOTICE)，逐图来源与哈希见 [ARTWORK.json](ARTWORK.json)。
-插画仅限个人非商业使用；授权事项由作者负责，见 NOTICE 中的作者声明。
 
 更新提示：0.4.8 的现有桌面窗口可能仍保留原路径旧样式。恢复默认后重应用不保证清除；请在后台任务结束后正常重开 DSH，再核验新版本。正式目录冷启动已经实测通过。主题选择回退时可在任务结束后正常重启排查；这属于恢复步骤，不代表根因已修复。
 
-## 来源与授权状态 / Source and permission record
+## 素材来源
 
-| 内容 / Content | 来源 / Source | 状态 / Status |
-| --- | --- | --- |
-| DIY Journal 1.14.1 皮肤与配图 | [Alphazerolan](https://github.com/Alphazerolan/diy-journal-skin) | 作者确认团队使用授权 / author-confirmed team permission |
-| 原角色及女仆改造 | 上善 / ZipZipPipe，见 [NOTICE](NOTICE) 所列公开署名 | 作者声明相关使用与再分发授权已取得 / author-declared use and redistribution permission |
-| Whale Desk 适配、新书桌与花饰 | Xtsaixuexi / OpenAI image generation | 项目自身贡献；不替代第三方角色许可 / project contribution does not grant third-party rights |
-
-本项目由 Xtsaixuexi 持续维护；授权记录、版权与来源事项由作者负责，并与维护者直接对接。This is the author's declaration; market review remains a separate maintainer decision. See NOTICE.
+| 内容 | 作者与来源 |
+| --- | --- |
+| 上游样式与 13 张沿用插画 | [Alphazerolan · DIY Journal 1.14.1](https://github.com/Alphazerolan/diy-journal-skin) |
+| 鲸鱼娘原始设计 | [上善](https://www.pixiv.net/users/62155430) |
+| 女仆再设计 | [ZipZipPipe](https://www.pixiv.net/users/18604994) |
+| 书桌适配、新首页与水彩花饰 | Xtsaixuexi，配图使用 OpenAI 图像生成工具 |
