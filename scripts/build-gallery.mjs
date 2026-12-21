@@ -12,7 +12,7 @@ for(const [id,title] of [['','首页'],['-messages','对话'],['-settings','设�
 for(const group of groups){md+=`## ${group}\n\n`;for(const scene of scenes.filter(s=>s.group===group))md+=`<a id="${scene.id}"></a>\n\n### ${scene.title}\n\n浅色与深色静态示例，功能行为由 DSH 宿主提供。\n\n![${scene.title}浅色](components/${scene.id}-light.png)\n\n<details>\n<summary>查看深色版本</summary>\n\n![${scene.title}深色](components/${scene.id}-dark.png)\n\n</details>\n\n`;}
 md+='## 完整配图库\n\n首页使用新生成的水彩书桌，其余 13 张继承插画保留原像素。导出图仅便于 GitHub 浏览，不替换皮肤内 SVG。来源与许可见 [ARTWORK.json](../skins/whale-desk/ARTWORK.json) 和 [LICENSE-ARTWORK](../LICENSE-ARTWORK)。\n\n';
 for(const item of art)md+=`### ${item.id==='home'?'首页 · 水彩小书桌':item.region}\n\n![${item.id==='home'?'鲸伴水彩小书桌':item.theme}](artwork/${item.id}.png)\n\n`;
-md+='### 新增水彩装饰\n\n![水彩鲸鱼与花饰](../skins/whale-desk/assets/desk/watercolor-vignette.png)\n\n## 文件与复现\n\n- `components/`：80 张组件预览，保持上游组件命名。\n- `artwork/`：14 张独立配图。\n- `../evidence/`：6 张全界面静态预览，性质见该目录 README。\n- [PREVIEW-MANIFEST.json](PREVIEW-MANIFEST.json)：100 张图片的来源、尺寸和 SHA-256。\n- [预览生成说明](PREVIEWS.md)：重新渲染和校验方法。\n';
+md+='### 新增水彩装饰\n\n![水彩鲸鱼与花饰](../skins/whale-desk/assets/desk/watercolor-vignette.webp)\n\n## 文件与复现\n\n- `components/`：80 张组件预览，保持上游组件命名。\n- `artwork/`：14 张独立配图。\n- `../evidence/`：6 张全界面静态预览，性质见该目录 README。\n- [PREVIEW-MANIFEST.json](PREVIEW-MANIFEST.json)：100 张图片的来源、尺寸和 SHA-256。\n- [预览生成说明](PREVIEWS.md)：重新渲染和校验方法。\n';
 await write('docs/COMPONENTS.md',md);
 const cards=scenes.flatMap(s=>['light','dark'].map(t=>({title:s.title,group:s.group,theme:t,src:`components/${s.id}-${t}.png`})));
 for(const [id,title] of [['','首页'],['-messages','对话'],['-settings','设置']])for(const theme of ['light','dark'])cards.unshift({title,group:'全界面',theme,src:`../evidence/whale-desk${id}-${theme}.png`});

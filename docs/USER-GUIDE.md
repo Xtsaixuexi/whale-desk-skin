@@ -1,6 +1,6 @@
 # 鲸伴 · 水彩小书桌使用手册
 
-适用皮肤：Whale Desk 1.1.3。文档更新：2026-12-15。
+适用皮肤：Whale Desk 1.1.4。文档更新：2026-12-21。
 
 [项目首页](../README.md) · [安装步骤](../INSTALL.md) · [DIY 参数](CUSTOMIZATION.md) · [常见问题](FAQ.md) · [完整图册](COMPONENTS.md)
 

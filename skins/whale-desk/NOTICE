@@ -5,7 +5,8 @@ The author confirms this is their own derivative project, based on DIY Journal
 1.14.1 by Alphazerolan. Upstream work and third-party rights retain their credits.
 New wallpaper and watercolor vignette: OpenAI image generation, 2026-10-21.
 New cream/wood/mauve palette, vector materials, typography and offline configuration tools.
-Original illustration pixels are retained; their SVG framing and UI colours were adapted.
+The 13 inherited illustrations keep their original dimensions and use WebP
+inside adapted SVG frames. The home wallpaper remains the original PNG.
 The home illustration is assets/desk/home.png. The skin uses CSS and native
 state selectors. No executable hooks, local pets or account data are included.
 
@@ -21,7 +22,8 @@ The upstream collection contains 14 illustrations generated with ChatGPT on
 2026-10-21. This package retains 13 in assets/diy-generated/ and uses a new
 watercolor desk for the home screen. See ARTWORK.json for sources and hashes.
 上游共 14 张主题插画，本包沿用其中 13 张，首页使用新绘制的水彩书桌。
-配图来源、文件路径与哈希见 ARTWORK.json。
+13 张沿用插画以原尺寸转为 WebP 并嵌入 SVG，首页仍使用原始 PNG。
+配图来源、编码参数、原始 PNG 与随包文件的哈希见 ARTWORK.json。
 
 CHARACTER ATTRIBUTION / 角色署名
 Character / 角色：DeepSeek 鲸鱼娘（大肥鱼）/ Whale-chan，蓝发女仆二创形象。
@@ -57,6 +59,10 @@ The DeepSeek name and whale mark identify the host application; no affiliation o
 ownership of its marks is claimed.
 
 FONTS / 字体
+Both fonts use the full WOFF2 web builds from diy-journal in dsh-skins
+at commit 4f7111399626015c29a1f4709d8818ea9c48023c. No glyphs were subsetted.
+两款字体均使用完整的 WOFF2 网页字体，保留原字符集与随附的 OFL 许可。
+
 LXGW WenKai: Copyright LXGW and Klee Project Authors; SIL Open Font License 1.1.
 https://github.com/lxgw/LxgwWenKai
 Full license: assets/LXGWWenKai-OFL.txt

@@ -19,7 +19,7 @@ const report = { kind: 'isolated-browser-regression', cssPipeline:process.env.SK
 const errors = [];
 page.on('pageerror', error => errors.push(error.message));
 let html = '';
-const mime = { '.css':'text/css', '.js':'text/javascript', '.ttf':'font/ttf', '.svg':'image/svg+xml', '.png':'image/png', '.html':'text/html' };
+const mime = { '.webp':'image/webp', '.woff2':'font/woff2', '.css':'text/css', '.js':'text/javascript', '.ttf':'font/ttf', '.svg':'image/svg+xml', '.png':'image/png', '.html':'text/html' };
 await page.route('**/*', async route => {
   const url = new URL(route.request().url());
   if (url.origin !== 'https://whale-desk.preview') return route.abort();
@@ -138,7 +138,7 @@ try {
     await badge.click();assert.equal(await badge.getAttribute('aria-expanded'),'true');
   });
   for (const theme of ['light','dark']) await test('native task page text and field contrast: '+theme,async()=>{
-    await load(`<div class="S0jZwq_page"><div class="S0jZwq_pageContent"><header class="S0jZwq_pageHeading"><h1>自动化任务</h1></header><div class="S0jZwq_searchField"><input placeholder="搜索任务" value="测试输入"></div><div class="S0jZwq_list"><div class="S0jZwq_empty"><h2>还没有自动化任务</h2></div></div><article class="S0jZwq_row"><h2 class="S0jZwq_rowTitle">每日灵感</h2><p class="S0jZwq_rowSummary">暂停</p></article></div></div><div class="_7D6uKa_board"><section class="_7D6uKa_column" data-status="todo"><header class="_7D6uKa_columnHeader"><h2 class="_7D6uKa_columnTitle">待办</h2></header></section></div>`,theme);
+    await load(`<div class="S0jZwq_page"><div class="S0jZwq_pageContent"><header class="S0jZwq_pageHeading"><h1>自动化任务</h1></header><div class="S0jZwq_searchField"><input placeholder="搜索任务" value="测试输入"></div><div class="S0jZwq_list"><div class="S0jZwq_empty"><h2>还没有自动化任务</h2></div></div><article class="S0jZwq_row"><h2 class="S0jZwq_rowTitle">每日灵感</h2><p class="S0jZwq_rowSummary">暂停</p></article></div></div><div data-dsh-taskboard-board class="_7D6uKa_board"><section class="_7D6uKa_column" data-status="todo"><header class="_7D6uKa_columnHeader"><h2 class="_7D6uKa_columnTitle">待办</h2></header></section></div>`,theme);
     const luminance=rgb=>{const channels=rgb.match(/[\d.]+/g).slice(0,3).map(Number).map(c=>{c/=255;return c<=0.04045?c/12.92:((c+0.055)/1.055)**2.4;});return channels[0]*0.2126+channels[1]*0.7152+channels[2]*0.0722;};
     const check=async(textSelector,surface)=>{const a=luminance(await style(textSelector,'color')),b=luminance(await style(surface,'backgroundColor'));assert.ok((Math.max(a,b)+.05)/(Math.min(a,b)+.05)>=4.5,textSelector+' needs readable contrast');};
     await check('.S0jZwq_pageHeading h1','.S0jZwq_pageContent');
@@ -152,7 +152,7 @@ try {
     assert.equal(await page.locator('.S0jZwq_searchField input').inputValue(),'可正常输入');
   });
   for (const theme of ['light','dark']) await test('native task creation dialog palette: '+theme,async()=>{
-    await load('<div role="dialog" class="_7D6uKa_modal"><h2 class="_7D6uKa_modalTitle">新建任务</h2><label>标题<input class="_7D6uKa_input" placeholder="一句话描述要做什么"></label><footer class="_7D6uKa_modalFooter"><button>取消</button></footer></div>',theme);
+    await load('<div role="dialog" aria-modal="true" class="_7D6uKa_modal"><h2 class="_7D6uKa_modalTitle">新建任务</h2><label>标题<input class="_7D6uKa_input" placeholder="一句话描述要做什么"></label><footer class="_7D6uKa_modalFooter"><button>取消</button></footer></div>',theme);
     assert.equal(await style('[role="dialog"]','backgroundColor'),theme==='dark'?'rgb(48, 39, 51)':'rgb(255, 250, 244)');
     assert.equal(await style('[role="dialog"]','color'),theme==='dark'?'rgb(241, 221, 234)':'rgb(112, 75, 109)');
     assert.equal((await style('[role="dialog"]','backgroundImage')),'none');
@@ -177,7 +177,7 @@ try {
   });
   for(const [region,target] of Object.entries(globalThis.WhaleDeskConfig.settingsTargets)) await test('settings identity survives inserted/reordered plugin: '+region,async()=>{
     const first=target.split(',')[0];
-    const attr=first.startsWith('.')?'class="'+first.slice(1)+'"':first.startsWith('#')?'id="'+first.slice(1)+'"':first.slice(1,-1);
+    const attr=first.startsWith('.')?'class="'+first.slice(1)+'"':first.startsWith('#')?'id="'+first.slice(1)+'"':first.slice(1,-1).replaceAll('][',' ').replace('$=','=');
     const nav=Array.from({length:12},(_,i)=>'<button class="wCInkW_navCell" '+(i===8?'aria-current="true"':'')+'>Custom plugin '+i+'</button>').join('');
     await load('<div data-shortcut-modal="settings" class="wCInkW_panel"><nav><div>'+nav+'</div></nav><div><div class="wCInkW_header"></div><div class="wCInkW_options"><div '+attr+'>Fixture</div></div></div></div>');
     assert.match(await style('.wCInkW_options','backgroundImage','::after'),new RegExp(region+'\\.svg'));

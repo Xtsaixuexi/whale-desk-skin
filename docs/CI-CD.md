@@ -25,7 +25,7 @@
 
 Artifacts 保留 14 天，下载需要登录 GitHub。安装 ZIP 解压后得到 `whale-desk` 目录，按[安装说明](../INSTALL.md)放入 DSH 皮肤目录。
 
-候选包保留运行 CSS、素材、字体、预览（含最新原生聊天图）、许可、来源表和中英文说明；不包含开发用 `DESK-OVERRIDES.css`、测试文档、`validation/`、历史聊天证据、配置器或独立 companion 应用。
+候选包保留运行 CSS、素材、字体、浅深色首页预览、许可、来源表和中英文说明；不包含开发用 `DESK-OVERRIDES.css`、测试文档、`validation/`、历史聊天证据、配置器或独立 companion 应用。
 说明中指向测试文档的链接会改为对应提交的源码链接。包内 CSS 与素材保持原字节。
 
 `package-manifest.json` 记录来源提交、是否存在本地未提交修改、每个文件及 ZIP 的 SHA-256。

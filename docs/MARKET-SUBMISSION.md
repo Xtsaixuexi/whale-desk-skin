@@ -2,6 +2,10 @@
 
 [查询最新投稿](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc) · [安装与更新](../INSTALL.md) · [验证记录](TESTING.md)
 
+## 1.1.4 · 2026-12-21
+
+上一轮 [#122](https://github.com/zhu1090093659/dsh-skins/pull/122) 已合并。1.1.4 的审核、CI 和合并状态以 [#123](https://github.com/zhu1090093659/dsh-skins/pull/123) 为准。参见[实机记录](NATIVE-PREVIEW.md)和[回归结果](TESTING.md)。
+
 ## 1.1.3 复评修订 · 2026-12-15
 
 鲸伴 · 水彩小书桌是非官方同人二创，仅供个人非商业使用，与 DSH 皮肤市场仓库及 DeepSeek 官方无关。角色权利归原权利人所有，鲸鱼娘原始设计归上善，女仆再设计归 ZipZipPipe。版权与合规责任由贡献者承担，本仓库仅作分发。贡献者及维护者为 Xtsaixuexi。

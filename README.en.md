@@ -6,15 +6,15 @@
 
 ## Current release and native captures
 
-Whale Desk **1.1.3** · [Market submissions](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc) · [CI and installation candidates](docs/CI-CD.md)
+Whale Desk **1.1.4** · [Market submissions](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc) · [CI and installation candidates](docs/CI-CD.md)
 
 Whale Desk is an unofficial fan work for personal, non-commercial use only. It is unaffiliated with the DSH skin market repository and DeepSeek. Character rights remain with their respective creators, 上善 (original Whale-chan design) and ZipZipPipe (maid redesign). Contributor and maintainer Xtsaixuexi assumes copyright and compliance responsibility. The market repository provides distribution only.
 
-| Light after user restart | Dark after original-path restart |
+| Light desktop | Dark desktop |
 | --- | --- |
-| ![Native light conversation](evidence/native/review-20261117/chat-light.jpg) | ![Native dark conversation](evidence/native/review-20261117/chat-dark.jpg) |
+| ![Light desktop](evidence/native/review-20261220/desktop-light.jpg) | ![Dark desktop](evidence/native/review-20261220/desktop-dark.jpg) |
 
-These unedited 1.1.3 native Windows captures were taken with the pet disabled and account/history sidebar collapsed. Dark wallpaper masking is lighter; completion and action rows have opaque surfaces. The historical theme rollback recovered after restart; its root cause remains unknown. [Current captures](docs/NATIVE-PREVIEW.md) and [tested limits](docs/TESTING.md).
+Windows captures from DSH 0.3.0-rc.4. See [capture history](docs/NATIVE-PREVIEW.md) and [market update #123](https://github.com/zhu1090093659/dsh-skins/pull/123).
 
 ## Documentation
 
@@ -66,7 +66,7 @@ Ready-to-import examples: [compact writing](docs/examples/compact-writing.json),
 
 Derived from **DIY Journal 1.14.1** by [Alphazerolan](https://github.com/Alphazerolan/diy-journal-skin). The base implementation and assets match upstream commit `e68820404ee7183b0f9b15d7dd444b9f48e03071`; newer attribution documents have been incorporated. Fourteen inherited illustrations are recorded; the active home illustration is replaced, with the other 13 slots retained and reframed.
 
-CSS covers conversations, menus, task panels, settings and both theme palettes. This is source coverage, not a claim that every interaction is tested. Native loading, the header/brand, composer proportions and usage settings were observed in 1.1.0 on Windows / DSH 0.2.1-rc.2 / Skin Center 0.4.8. Version 1.1.3 adds setting-page identity, dark-surface and configuration-race fixes. Native smoke checks and isolated CSS/browser checks are documented in [TESTING.md](docs/TESTING.md); a complete cross-platform certification is not claimed.
+Version 1.1.4 updates sidebar collapse behavior, settings illustrations, running indicators and dialog colors. Verification includes 11 configuration tests, 44 browser cases in each of three CSS pipelines and 80 checks with rc.4 styles. See [test scope](docs/TESTING.md).
 
 Desktop pets are separate DSH packages and are not bundled here or in the upstream skin repository. The upstream visual editor is also a separate project targeting `diy-journal`. Our offline editor does not include its two-photo collage, tape editing or in-app settings entry. Default installation registers no JavaScript hooks; native CSS state fallbacks remain available.
 

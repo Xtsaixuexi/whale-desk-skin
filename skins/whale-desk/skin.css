@@ -99,6 +99,7 @@ body {
   --dsw-alias-toast-bg: #4c2949;
   --dsw-alias-tooltip-bg: #4f294b;
   --dsw-alias-tooltip-fg: #f5eef4;
+  --dsw-alias-tooltip-label: #f5eef4;
 
   /* 文字所在的最小面 */
   --dsw-specific-bubble: rgba(255,255,255, .72);
@@ -197,6 +198,7 @@ body[data-ds-dark-theme] {
   --dsw-alias-toast-bg: #442a41;
   --dsw-alias-tooltip-bg: #f1eaf1;
   --dsw-alias-tooltip-fg: #4f294b;
+  --dsw-alias-tooltip-label: #4f294b;
 
   --dsw-specific-bubble: rgba(52,35,50, .74);
   --dsw-specific-bubble-highlight: rgba(80,56,78, .85);

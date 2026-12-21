@@ -8,118 +8,248 @@
       "id": "account",
       "region": "设置-账号与余额",
       "theme": "鲸鱼存钱罐",
-      "sha256": "2adbf91eff529c103d89645a37adbb23dfc6f5d6cbef77992145420d69aabcd7",
+      "sha256": "8c07c8f036ac84b48b6d05a0beac715485ef1b99e251fc33b8b01035403b5ede",
       "path": "assets/diy-generated/account.svg",
-      "packagedSha256": "413068ac27223d67eb9256b84962b2746d652c967a8c7a4298cfb09c6ed2a24b",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "b27b941009bc17404597afd2084a2b80fe43ba13ccbee5680dc3eb62c18a33e7",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "2adbf91eff529c103d89645a37adbb23dfc6f5d6cbef77992145420d69aabcd7",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1774,
+          887
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "general",
       "region": "设置-通用设置",
       "theme": "整理晨间小屋",
-      "sha256": "2623db5f49c2b5f887e8b8e91cab8efb3b6c9df6d04e2c822b093222b44eec2a",
+      "sha256": "47a40ac94c116b1308c4b5ef2838c46f0ffdf209b30d72e0b3a4a99b4937b13d",
       "path": "assets/diy-generated/general.svg",
-      "packagedSha256": "e7e51c55664d70140d586bf40f0c43dc1fa6829c7466a29259cdbbebb497548a",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "f274fb1b62390e8f03c831e64ab3f1b3561ab09faa893ae01d914eac957a4aa4",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "2623db5f49c2b5f887e8b8e91cab8efb3b6c9df6d04e2c822b093222b44eec2a",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1619,
+          971
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "models",
       "region": "设置-模型",
       "theme": "星图学习时间",
-      "sha256": "08b45b42b0d533006193a74e0d226d320ec3ae2b1a8f13fd371c3957c566befd",
+      "sha256": "065ff363ded14a6d2e571d30424d124def3d3ea04d2444a9f1c5d34f7282951c",
       "path": "assets/diy-generated/models.svg",
-      "packagedSha256": "bbe2766cc0d042fe450c83e2fa9f0dcf8ba74fd7c1613f7da9c2363a0898378c",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "6f0eadffea141ef245219661946e13119ddf284605c9eff321f8e6c40e5c3c16",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "08b45b42b0d533006193a74e0d226d320ec3ae2b1a8f13fd371c3957c566befd",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1484,
+          1060
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "plugins",
       "region": "设置-内置插件",
       "theme": "拼好一只小鲸鱼",
-      "sha256": "10abb847b17591b2fda5fad9e5e2dd75ecfcba357406ecbf1379244d5e2b8ff7",
+      "sha256": "7a306c009c2042fc2bc9f10403e7a8f0f17c19e89511e7e22bf5953a3a50ba43",
       "path": "assets/diy-generated/plugins.svg",
-      "packagedSha256": "577c8d9bba22f760fb1b1e169ff6e9d14cf5ebea41c780ae934aa31a2b2c6a25",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "52360b31405643524dfe5d296104648b68e64c98ad8c43387e4840dcbb532c42",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "10abb847b17591b2fda5fad9e5e2dd75ecfcba357406ecbf1379244d5e2b8ff7",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1564,
+          1006
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "presets",
       "region": "设置-Agent预设",
       "theme": "准备下一次冒险",
-      "sha256": "b9447cf111ba63c39ff84c08ca26865d0db3fdf59a787998b7af726d0229074b",
+      "sha256": "657ddaca6d30a75190bd664020fe923111ded5aaf372b764bd886fdedff613cf",
       "path": "assets/diy-generated/presets.svg",
-      "packagedSha256": "c6cd143e1100a30200ac63187b82b1e47174464044801d50b31be4f65fe05ce7",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "e8518576cf4f9bdd86e0424c4f87e169044087904608a48ee3d1c24d0b668160",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "b9447cf111ba63c39ff84c08ca26865d0db3fdf59a787998b7af726d0229074b",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "archive",
       "region": "设置-已归档会话",
       "theme": "收藏温柔回忆",
-      "sha256": "6691e4358ad0f6dd8c6e608abbe4777b5a148c38d05c4e6a280fcb5187cbed72",
+      "sha256": "7514ffb26312c4c62bdfcc05e0234f866e89e8cd1e58ca1926209d2491906d4a",
       "path": "assets/diy-generated/archive.svg",
-      "packagedSha256": "9b569f2119b7be904ddf7e1af7be0604dc1bee932b8c3562fd3f921ee5590bd2",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "9486786cf1bc0cbd6054f0ce0dca711edce2c7d38cda6dcdd973c6620d122f07",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "6691e4358ad0f6dd8c6e608abbe4777b5a148c38d05c4e6a280fcb5187cbed72",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "web",
       "region": "设置-Web插件",
       "theme": "海边电话",
-      "sha256": "bd225dae35b1fe7d9067a5d6db1a977afd23df811934d5d2089662d9cc9db154",
+      "sha256": "3747bdab5611a1b16ef985740b900980a6f6d36f87ce35d7af01b467f95212fa",
       "path": "assets/diy-generated/web.svg",
-      "packagedSha256": "b7a560082100564fd193c77507420afeede8cbce9adac963f7db4abf6570f50d",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "de9493c162c66d73e682bd221a9e6df5820a1e80507ce6b72fa6648f6d7bd96f",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "bd225dae35b1fe7d9067a5d6db1a977afd23df811934d5d2089662d9cc9db154",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1402,
+          1122
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "skins",
       "region": "设置-皮肤",
       "theme": "挑选今日配色",
-      "sha256": "c80b1c754762405d9ba6340c4817011e95ce76d530b9ec9cccc89ca67477c2a5",
+      "sha256": "0e5e9894d78a1780f3a6660043ba9046315860b0f32629b3392dd669d175b5f8",
       "path": "assets/diy-generated/skins.svg",
-      "packagedSha256": "04ce57d6d841d878041c42ca8803eb107fdf9e529ac5dd86bc78306aaa975281",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "106f7aa668dad2a288f0bb5b34260fbee1eec99350947d22fceb68a017b7e72f",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "c80b1c754762405d9ba6340c4817011e95ce76d530b9ec9cccc89ca67477c2a5",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1774,
+          887
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "pets",
       "region": "设置-宠物",
       "theme": "草地上的小伙伴",
-      "sha256": "4b20c13159e468edd245ce93a57bda55f9c80f666fe3dbf12ff0ef3335f69477",
+      "sha256": "e26c4ca2c7e10eddf905bbec052ecff76a98eaf78df2bc415447b4fd621d278f",
       "path": "assets/diy-generated/pets.svg",
-      "packagedSha256": "e953be474e1fd56695aeca7c305fff09b473592ab8fa2246c579a8387f30bebe",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "e168d5832f5a060434eefff614aef854e1da8e0d225255c0eaa0735d7ea7532d",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "4b20c13159e468edd245ce93a57bda55f9c80f666fe3dbf12ff0ef3335f69477",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "workshop",
       "region": "设置-创意工坊",
       "theme": "手账文具小摊",
-      "sha256": "e0b5877a642a743e58fc991a2140fa82111e8e23ccf19886e521e2634be3735a",
+      "sha256": "9c74d064380455962de38f6f878ba493f8351a07dee5def16c1c9accdb2a5c32",
       "path": "assets/diy-generated/workshop.svg",
-      "packagedSha256": "bdd0e7f800eabde7aec33a9eb331aa8650e91401f728fe76d49546337063d654",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "ee5df54cd36c26943e91d7aee120e921c8115fc87da94c8f24001a623a155ec7",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "e0b5877a642a743e58fc991a2140fa82111e8e23ccf19886e521e2634be3735a",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1774,
+          887
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "usage",
       "region": "设置-使用统计",
       "theme": "数一数今日星光",
-      "sha256": "8ab28c7ddace0fe4ec03d8658fc52bcdf5acda0f40f738b2300c2e28fd1dc849",
+      "sha256": "b9b705c8156bb3a2b9ff730643ce404341c98122655a00a8d32eb2547322e302",
       "path": "assets/diy-generated/usage.svg",
-      "packagedSha256": "9d0e374bcbb40a9b1232ba58a919474d4499c7443ef1a0a041f2f5b06a629a25",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "27c589db4604f7e26530192fbe2a5e846417527c21749d807b4900d31f9c16ed",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "8ab28c7ddace0fe4ec03d8658fc52bcdf5acda0f40f738b2300c2e28fd1dc849",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1563,
+          1006
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "settings-sidebar",
       "region": "设置界面左栏",
       "theme": "拿手账招手的透明贴纸",
-      "sha256": "07de11b68167d7c7c0018847472a81b2a6f84ba3f0e5015358c33a5e97436aa9",
+      "sha256": "2ed0037792eb620f06fbae05f7bc46ae2e7a6a18d274b8107b47a5925a575546",
       "path": "assets/diy-generated/settings-sidebar.svg",
-      "packagedSha256": "8c60ec789a556c1da611ecf33097eef971f834304f698aa3dc239a09691ca7fb",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "d630d1847d71650ba5e453733ce6c145621974704e7570b6cf21a22d974dc92e",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "07de11b68167d7c7c0018847472a81b2a6f84ba3f0e5015358c33a5e97436aa9",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1178,
+          1335
+        ],
+        "alpha": "lossless"
+      }
     },
     {
       "id": "main-sidebar",
       "region": "主界面左栏",
       "theme": "休息一小会",
-      "sha256": "ab37c2c93eee8c04f47fe323619ee7390a15739937accfbe9aa2de1b1a80d06c",
+      "sha256": "143d46df9567f1da36d87a50f849a07627c96247c67a0fa87abeb1e5311ffbdd",
       "path": "assets/diy-generated/main-sidebar.svg",
-      "packagedSha256": "bdc7a4d771a4972ae20aeaaff3c347e761179e26bebde78e70de5c009e02ea68",
-      "status": "retained-illustration-adapted-frame"
+      "packagedSha256": "dd6f3bfd04191dfe59a6fa14c774425206f8abfb09dea9a5e74d0c1e1e7166b8",
+      "status": "webp-adapted-frame",
+      "sourceSha256": "ab37c2c93eee8c04f47fe323619ee7390a15739937accfbe9aa2de1b1a80d06c",
+      "encoding": {
+        "format": "WebP",
+        "quality": 76,
+        "dimensions": [
+          1564,
+          1006
+        ],
+        "alpha": "lossless"
+      }
     }
   ],
   "usage": {
@@ -131,7 +261,7 @@
     "commit": "e68820404ee7183b0f9b15d7dd444b9f48e03071",
     "version": "1.14.1"
   },
-  "hashMeaning": "For inherited images, upstream sha256 records embedded raster bytes; packagedSha256 records the adapted SVG file.",
+  "hashMeaning": "sourceSha256 identifies the original PNG when converted. sha256 identifies the current raster (embedded WebP for inherited art). packagedSha256 identifies the complete adapted SVG.",
   "customImages": [
     {
       "path": "assets/desk/home.png",
@@ -141,11 +271,21 @@
       "sha256": "52a987e55ae93e5c8ccbf60468528a13b183ffc8b597e2ea5954accf4d750b10"
     },
     {
-      "path": "assets/desk/watercolor-vignette.png",
+      "path": "assets/desk/watercolor-vignette.webp",
       "theme": "透明水彩鲸鱼、雏菊和文具",
       "generator": "OpenAI image generation",
       "date": "2026-10-21",
-      "sha256": "9b82c84e1b426624a188bc603f0643ce19b913de5afe349b163b3c149d839436"
+      "sha256": "4cdd0b4f7d6b8a06f2bd8f0c08a3496f263f7182f2a8f5eeeb22ae8e208306ca",
+      "sourceSha256": "9b82c84e1b426624a188bc603f0643ce19b913de5afe349b163b3c149d839436",
+      "encoding": {
+        "format": "WebP",
+        "quality": 95,
+        "dimensions": [
+          2172,
+          724
+        ],
+        "alpha": "lossless"
+      }
     }
   ]
 }

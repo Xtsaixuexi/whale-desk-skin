@@ -16,7 +16,7 @@ node scripts/check-release.mjs
 
 `scripts/preview-scenes.mjs` 定义 40 个虚构界面片段，`scripts/preview-layout.css` 只补充文档宿主布局。皮肤的 `skin.css` 与 `patches.css` 提供实际主题样式。部分示例布局和图标为文档替代物，不承诺精确还原宿主 DOM。
 
-`docs/artwork` 从现有 SVG 中提取原始 PNG 像素，首页直接复制当前水彩书桌。继承插画没有重新绘制。图片来源、尺寸、SHA-256 见 [PREVIEW-MANIFEST.json](PREVIEW-MANIFEST.json)。
+首页直接复制源图。其余 13 张插画从 SVG 内嵌的 WebP 解码为 PNG。生成器只更新文档图册，保留安装目录中的市场预览。图片来源、尺寸和 SHA-256 见 [清单](PREVIEW-MANIFEST.json)。
 
 ## 与上游展示范围对照
 

@@ -8,7 +8,7 @@
 
 ### 下载后怎么还是只有一张背景图？
 
-1.1.3 的皮肤列表使用 `preview/light.jpg` 和 `preview/dark.jpg`；背景原图位于 `assets/desk/home.png`。完整展示在 [COMPONENTS.md](COMPONENTS.md)、`docs/components`、`docs/artwork` 和 `evidence` 中。旧的 v1.1.1 Release 仓库 ZIP 保留首次发布内容；要拿到后来增加的 100 张图片和新手册，请下载 [当前完整仓库](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip)。
+1.1.4 的皮肤列表使用 `preview/light.jpg` 和 `preview/dark.jpg`；背景原图位于 `assets/desk/home.png`。完整展示在 [COMPONENTS.md](COMPONENTS.md)、`docs/components`、`docs/artwork` 和 `evidence` 中。旧的 v1.1.1 Release 仓库 ZIP 保留首次发布内容；要拿到后来增加的 100 张图片和新手册，请下载 [当前完整仓库](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip)。
 
 ### GitHub 上点击 HTML 为什么只看到代码？
 
@@ -104,7 +104,7 @@ GitHub 文件页面主要展示源代码。下载并完整解压仓库后，在�
 
 ### 能在其他操作系统或新版 DSH 使用吗？
 
-文件结构可供其他环境参考，但已观察环境是 Windows、DSH `0.2.1-rc.2`、Skin Center `0.4.8`。未做验证的系统或版本不能标成已兼容；宿主组件类名改变后可能需要更新 CSS。
+实机记录来自 Windows DSH 0.3.0-rc.4 和 Skin Center 0.4.32。其他平台可参考[测试范围](TESTING.md)自行核验。
 
 ## 恢复与问题报告
 

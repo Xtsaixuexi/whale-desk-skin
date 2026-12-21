@@ -4,7 +4,7 @@
 
 ## 获取当前版本
 
-当前版本为 **1.1.3**。可下载完整仓库，或查看[独立皮肤目录](https://github.com/Xtsaixuexi/whale-desk-skin/tree/main/skins/whale-desk)。[市场投稿进度](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc)由维护者在 GitHub 更新。
+当前版本为 **1.1.4**。可下载完整仓库，或查看[独立皮肤目录](https://github.com/Xtsaixuexi/whale-desk-skin/tree/main/skins/whale-desk)。[市场投稿进度](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc)由维护者在 GitHub 更新。
 
 ## 选择下载内容
 
@@ -115,8 +115,8 @@ node scripts/configure.mjs --reset --skin "$env:USERPROFILE\.dsh\skins\whale-des
 
 ## 兼容性说明
 
-已观察环境为 Windows、DSH `0.2.1-rc.2`、Skin Center `0.4.8`。这是观察记录，不是宣称其他版本不能用，也不是承诺所有功能已测。当前仓库皮肤为 1.1.3；已完成的实机操作、自动化回归与未测范围见 [测试状态](docs/TESTING.md)。
+1.1.4 的实机环境为 Windows、DSH 0.3.0-rc.4、Skin Center 0.4.32。[查看测试范围](docs/TESTING.md)。
 
-覆盖正在使用的皮肤后，如页面仍保留旧效果，先在皮肤中心恢复“官方默认”，再应用 Whale Desk。此操作通常会切换外观，但当前 0.4.8 桌面窗口仍可能保留同路径旧 CSS，不能视作升级验证通过。
+使用旧版皮肤中心时，同一路径的 CSS 可能被缓存。可以先恢复“官方默认”，再应用 Whale Desk。
 
-更新提示：0.4.8 的现有桌面窗口可能仍保留原路径旧样式。恢复默认后重应用不保证清除；请在后台任务结束后正常重开 DSH，再核验新版本。此次未强制重启正在运行任务的宿主。
+如果仍显示旧样式，请等任务结束后正常重开 DSH，再检查版本。

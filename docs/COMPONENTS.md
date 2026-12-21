@@ -709,7 +709,7 @@
 
 ### 新增水彩装饰
 
-![水彩鲸鱼与花饰](../skins/whale-desk/assets/desk/watercolor-vignette.png)
+![水彩鲸鱼与花饰](../skins/whale-desk/assets/desk/watercolor-vignette.webp)
 
 ## 文件与复现
 

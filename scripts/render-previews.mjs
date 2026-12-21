@@ -12,7 +12,7 @@ const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CH
 const context=await browser.newContext({viewport:{width:1200,height:850},deviceScaleFactor:1,reducedMotion:'reduce'});
 const page=await context.newPage();
 const errors=[]; let html='';
-const mime={'.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf','.woff2':'font/woff2','.jpg':'image/jpeg'};
+const mime={'.webp':'image/webp','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.ttf':'font/ttf','.woff2':'font/woff2','.jpg':'image/jpeg'};
 await page.route('**/*',async route=>{
   const url=new URL(route.request().url());
   if(url.origin!=='https://whale-desk.preview')return route.abort();
@@ -34,7 +34,6 @@ async function render(file,content,title,theme,full=false){
   if(bad.length)throw new Error('Broken image: '+bad.join(','));
   await fs.mkdir(path.dirname(path.join(root,file)),{recursive:true});
   await page.screenshot({path:path.join(root,file),fullPage:true,animations:'disabled'});
-  if(full && title==='首页') await page.screenshot({path:path.join(root,`skins/whale-desk/preview/${theme}.jpg`),type:'jpeg',quality:90,fullPage:true,animations:'disabled'});
   console.log(file);
   return record(file,{theme,title,kind:'static-css-fixture'});
 }
@@ -55,10 +54,25 @@ try{
     for(const id of ['home','account','general','models','plugins','presets','archive','web','skins','pets','workshop','usage','settings-sidebar','main-sidebar']){
       const source=id==='home'?'skins/whale-desk/assets/desk/home.png':`skins/whale-desk/assets/diy-generated/${id}.svg`;
       const bytes=await fs.readFile(path.join(root,source));
-      const raster=id==='home'?bytes:[...bytes.toString().matchAll(/data:image\/[^;]+;base64,([^"']+)/g)].map(m=>Buffer.from(m[1],'base64')).sort((a,b)=>b.length-a.length)[0];
+      let raster=id==='home'?bytes:[...bytes.toString().matchAll(/data:image\/[^;]+;base64,([^"']+)/g)].map(m=>Buffer.from(m[1],'base64')).sort((a,b)=>b.length-a.length)[0];
       if(!raster)throw new Error('Missing artwork '+id);
+      // The shipped SVGs embed WebP. Keep the documentation gallery in real PNG format.
+      const isWebP=raster.toString('ascii',8,12)==='WEBP';
+      if(isWebP){
+        const png=await page.evaluate(async src=>{
+          const image=new Image();
+          image.src='data:image/webp;base64,'+src;
+          await image.decode();
+          const canvas=document.createElement('canvas');
+          canvas.width=image.naturalWidth;
+          canvas.height=image.naturalHeight;
+          canvas.getContext('2d').drawImage(image,0,0);
+          return canvas.toDataURL('image/png').split(',')[1];
+        },raster.toString('base64'));
+        raster=Buffer.from(png,'base64');
+      }
       const file=`docs/artwork/${id}.png`;await fs.writeFile(path.join(root,file),raster);
-      manifest.artwork.push(await record(file,{id,source,kind:'original-raster-extraction'}));
+      manifest.artwork.push(await record(file,{id,source,kind:isWebP?'decoded-webp':'original-raster-extraction'}));
     }
     await fs.writeFile(path.join(root,'docs/PREVIEW-MANIFEST.json'),JSON.stringify(manifest,null,2)+'\n');
   }

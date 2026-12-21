@@ -25,7 +25,7 @@ function walk(dir) {
 }
 const files = walk(root);
 const manifestPath = path.join(skin, 'skin.json'), manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-if (manifest.skinManifestVersion !== 2 || manifest.id !== 'whale-desk' || manifest.version !== '1.1.3') failures.push('Unexpected manifest identity/version');
+if (manifest.skinManifestVersion !== 2 || manifest.id !== 'whale-desk' || manifest.version !== '1.1.4') failures.push('Unexpected manifest identity/version');
 if (manifest.facets || manifest.requires) failures.push('Default package must not register hooks');
 if (manifest.sourceUrl?.includes('Alphazerolan')) failures.push('Upstream is not this project release URL');
 for (const ref of [manifest.contributes.stylesheet, manifest.contributes.patches, ...Object.values(manifest.preview), ...Object.values(manifest.contributes.backgroundMedia).map(x => x.src)]) reference(manifestPath, ref);
@@ -70,8 +70,9 @@ if (patch.includes('/* WHALE DESK DIY START */')) failures.push('Personal DIY co
 const override = fs.readFileSync(path.join(skin, 'DESK-OVERRIDES.css'), 'utf8').trim();
 if (!patch.trimEnd().endsWith(override)) failures.push('Finishing layer differs: run scripts/sync-overrides.mjs');
 globalThis.WhaleDeskConfig.normalize({});
-for (const font of ['assets/LXGWWenKai-Medium.ttf', 'assets/LongCang-Regular-v215.ttf', 'assets/LXGWWenKai-OFL.txt', 'assets/LongCang-OFL-v215.txt']) reference(manifestPath, font);
+for (const font of ['assets/LXGWWenKai-Medium.woff2', 'assets/LongCang-Regular-v215.woff2', 'assets/LXGWWenKai-OFL.txt', 'assets/LongCang-OFL-v215.txt']) reference(manifestPath, font);
 const previewManifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/PREVIEW-MANIFEST.json'), 'utf8'));
+if (previewManifest.skinVersion !== manifest.version) failures.push('Preview gallery version differs from the skin');
 const previewFiles = [...previewManifest.components, ...previewManifest.screens, ...previewManifest.artwork];
 if (previewManifest.components.length !== 80 || previewManifest.screens.length !== 6 || previewManifest.artwork.length !== 14) failures.push('Incomplete preview gallery');
 if (new Set(previewFiles.map(x => x.file)).size !== 100) failures.push('Duplicate preview gallery entries');

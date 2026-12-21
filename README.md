@@ -8,17 +8,17 @@
 
 ## 当前版本与实机效果
 
-更新于 **2026-12-15**，皮肤 **1.1.3**。这是 DSH 桌面皮肤，不是 DeepSeek 手机 App 主题。
+**1.1.4 · 2026-12-21**　适用于 DSH 桌面端。新版跟随宿主更新了侧栏、设置插画和会话状态，修正了深色提示与任务弹窗的配色。
 
 鲸伴 · 水彩小书桌是非官方同人二创，仅供个人非商业使用，与 DSH 皮肤市场仓库及 DeepSeek 官方无关。角色权利归原权利人所有，鲸鱼娘原始设计归上善，女仆再设计归 ZipZipPipe。版权与合规责任由贡献者承担，本仓库仅作分发。贡献者及维护者为 Xtsaixuexi。 [署名与素材范围](skins/whale-desk/NOTICE)。
 
 [市场投稿进度](https://github.com/zhu1090093659/dsh-skins/pulls?q=is%3Apr+author%3AXtsaixuexi+whale-desk+sort%3Acreated-desc) · [投稿记录](docs/MARKET-SUBMISSION.md) · [CI/CD 与安装候选包](docs/CI-CD.md)
 
-| 浅色 · 用户重启后恢复并复测 | 深色 · 正式目录冷启动后实测 |
+| 日光 · 浅色桌面 | 晚灯 · 深色桌面 |
 | --- | --- |
-| ![浅色真实对话](evidence/native/review-20261117/chat-light.jpg) | ![深色真实对话](evidence/native/review-20261117/chat-dark.jpg) |
+| ![浅色桌面](evidence/native/review-20261220/desktop-light.jpg) | ![深色桌面](evidence/native/review-20261220/desktop-dark.jpg) |
 
-以上为 1.1.3 的原生窗口截图，关闭桌宠、收起账户和历史会话侧栏后直接保存，未修图。减轻深色遮罩，并为完成提示、时间和消息操作增加独立底色。[四张最新实机图](docs/NATIVE-PREVIEW.md) · [测试范围](docs/TESTING.md)。浅色自动回退的历史问题在重启后恢复，根因仍未确认。
+上图来自 Windows DSH 0.3.0-rc.4。查看[实机截图与拍摄版本](docs/NATIVE-PREVIEW.md)和[测试记录](docs/TESTING.md)。
 
 ## 从这里开始
 
@@ -72,11 +72,11 @@
 
 完整仓库可公开浏览和下载；仅安装皮肤也可查看 [公开皮肤文件与安装说明](https://github.com/Xtsaixuexi/dsh-skins/tree/feat/whale-desk/skins/whale-desk)。
 
-当前仓库版本为 **1.1.3**，包含设置错位、深色菜单和配置切换修复。优先下载下面的当前仓库 ZIP；旧的 v1.1.1 Release 保留原样。[查看验证范围](docs/TESTING.md)。
+**获取 1.1.4**　[下载完整仓库 ZIP](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip) 或从 [CI](https://github.com/Xtsaixuexi/whale-desk-skin/actions) 下载通过检查的安装包。市场更新进度见 [#123](https://github.com/zhu1090093659/dsh-skins/pull/123)。
 
-[下载 v1.1.1 预发布版](https://github.com/Xtsaixuexi/whale-desk-skin/releases/tag/v1.1.1)：仅安装请选择 `whale-desk-1.1.1.zip`；完整仓库包另含 DIY 工具和文档。
+安装包仅包含运行文件。需要编辑器、配置示例或完整图册时，请下载完整仓库。
 
-**获取最新完整图册：** [下载当前仓库 ZIP](https://github.com/Xtsaixuexi/whale-desk-skin/archive/refs/heads/main.zip)。图册在 v1.1.1 首次发布后补充；该版本 Release 中的旧仓库 ZIP 保留原样，最新图片请下载这里。
+已有自定义样式时，请先导出 DIY 配置并备份原目录，再用新版替换。
 
 1. 下载并解压仓库，把 **`skins/whale-desk` 文件夹**复制到 DSH 数据目录下的 `skins` 中。
 2. 默认路径为 Windows 的 `%USERPROFILE%\.dsh\skins\whale-desk`；自定义数据目录以 `DSH_HOME` 为准。
@@ -95,7 +95,7 @@
 | 设置配图 | 账号、通用、模型、插件、预设、归档、Web 插件、皮肤、宠物、工坊、使用统计 |
 | 主题与可访问性 | 浅色／深色配色、键盘焦点、窄屏规则；部分组件保留上游装饰 |
 
-以上是**代码与素材覆盖范围**。1.1.3 复测了正式目录重启、浅深色欢迎页和聊天布局；11 项工具测试、同一套 44 项浏览器用例在三种 CSS 管线中通过。真实发送、停止、长代码滚动和窄窗口等是此前版本的历史测试，不等于本轮全部重测。详见 [测试记录](docs/TESTING.md)。
+1.1.4 通过了 11 项配置测试、三组各 44 项浏览器回归和 80 项基于 rc.4 样式的检查。实机操作范围及历史记录见 [测试说明](docs/TESTING.md)。
 
 ## 和 DIY 手账本是什么关系
 
@@ -141,7 +141,7 @@ node scripts/configure.mjs --config /path/to/whale-desk.config.json
 
 ## 兼容性与已知限制
 
-- 格式：DSH Skin v2；已观察环境：Windows、DSH `0.2.1-rc.2`、Skin Center `0.4.8`。
+- DSH Skin v2。实机环境为 Windows、DSH 0.3.0-rc.4、Skin Center 0.4.32。
 - 部分选择器依赖 DSH 当前组件类名，应用更新后可能需要调整。
 - 浅深色关键界面已实测，完整跨平台回归尚未完成；主题回退的重启恢复记录不等于根因修复。
 - 远程访问和权限面板只适配外观，不增加权限、不启动服务。

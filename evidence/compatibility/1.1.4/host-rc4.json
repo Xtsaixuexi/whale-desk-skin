@@ -1,0 +1,1051 @@
+{
+  "dsh": "0.3.0-rc.4",
+  "skinCenter": "0.4.32",
+  "webAll": "0.4.28",
+  "hostModules": 23,
+  "sourceHashes": [
+    "b70ecd6e3792e8bfe8d99e3eba1996fb5a762485a1422c342cf65eb52fd3d60d",
+    "993e7436e12f5ef36920f102277038c992c427ca88c5befed1b57af7660d7621"
+  ],
+  "checks": [
+    {
+      "msg": "light/desktop/expanded decor",
+      "ok": true,
+      "value": "block"
+    },
+    {
+      "msg": "light/desktop/expanded sidebar has paper/brand",
+      "ok": true,
+      "value": {
+        "decor": "block",
+        "col": "rgb(255, 250, 244)",
+        "bg": "none",
+        "width": "260px",
+        "pointer": "auto",
+        "side": "rgb(255, 250, 244)",
+        "shadow": "none",
+        "toggle": [
+          28,
+          28,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "url(\"https://skin.test/assets/desk/brand.svg\")",
+        "foot": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")",
+        "footDisplay": "block",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(255, 250, 244)",
+        "start": "rgb(255, 250, 244)",
+        "fg": "rgb(245, 238, 244)",
+        "tip": "rgb(79, 41, 75)",
+        "contrast": 10.52
+      }
+    },
+    {
+      "msg": "light/desktop/expanded foot artwork",
+      "ok": true,
+      "value": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")"
+    },
+    {
+      "msg": "light/desktop/expanded action strips",
+      "ok": true,
+      "value": [
+        "rgb(255, 250, 244)",
+        "rgb(255, 250, 244)"
+      ]
+    },
+    {
+      "msg": "light/desktop/expanded tooltip AA",
+      "ok": true,
+      "value": [
+        "rgb(245, 238, 244)",
+        "rgb(79, 41, 75)",
+        10.52
+      ]
+    },
+    {
+      "msg": "light/desktop/expanded header and headline",
+      "ok": true,
+      "value": [
+        "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")"
+      ]
+    },
+    {
+      "msg": "light/desktop/collapsed decor",
+      "ok": true,
+      "value": "none"
+    },
+    {
+      "msg": "light/desktop/collapsed toggle clickable",
+      "ok": true,
+      "value": [
+        28,
+        28,
+        "visible",
+        "auto",
+        true
+      ]
+    },
+    {
+      "msg": "light/web-all/expanded decor",
+      "ok": true,
+      "value": "block"
+    },
+    {
+      "msg": "light/web-all/expanded sidebar has paper/brand",
+      "ok": true,
+      "value": {
+        "decor": "block",
+        "col": "rgb(255, 250, 244)",
+        "bg": "none",
+        "width": "320px",
+        "pointer": "auto",
+        "side": "rgb(255, 250, 244)",
+        "shadow": "none",
+        "toggle": [
+          44,
+          44,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "url(\"https://skin.test/assets/desk/brand.svg\")",
+        "foot": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")",
+        "footDisplay": "block",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(255, 250, 244)",
+        "start": "rgb(255, 250, 244)",
+        "fg": "rgb(245, 238, 244)",
+        "tip": "rgb(79, 41, 75)",
+        "contrast": 10.52
+      }
+    },
+    {
+      "msg": "light/web-all/expanded foot artwork",
+      "ok": true,
+      "value": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")"
+    },
+    {
+      "msg": "light/web-all/expanded action strips",
+      "ok": true,
+      "value": [
+        "rgb(255, 250, 244)",
+        "rgb(255, 250, 244)"
+      ]
+    },
+    {
+      "msg": "light/web-all/expanded tooltip AA",
+      "ok": true,
+      "value": [
+        "rgb(245, 238, 244)",
+        "rgb(79, 41, 75)",
+        10.52
+      ]
+    },
+    {
+      "msg": "light/web-all/expanded header and headline",
+      "ok": true,
+      "value": [
+        "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")"
+      ]
+    },
+    {
+      "msg": "light/web-all/collapsed decor",
+      "ok": true,
+      "value": "none"
+    },
+    {
+      "msg": "light/web-all/collapsed 52px transparent rail",
+      "ok": true,
+      "value": {
+        "decor": "none",
+        "col": "rgba(0, 0, 0, 0)",
+        "bg": "none",
+        "width": "52px",
+        "pointer": "none",
+        "side": "rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "toggle": [
+          44,
+          44,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "",
+        "foot": "none",
+        "footDisplay": "inline",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(255, 250, 244)",
+        "start": "rgb(255, 250, 244)",
+        "fg": "rgb(245, 238, 244)",
+        "tip": "rgb(79, 41, 75)",
+        "contrast": 10.52
+      }
+    },
+    {
+      "msg": "light/web-all/collapsed toggle clickable",
+      "ok": true,
+      "value": [
+        44,
+        44,
+        "visible",
+        "auto",
+        true
+      ]
+    },
+    {
+      "msg": "light gold",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light active",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light unselected",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light done",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light markdown",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light pdf",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light toast",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light tab",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(255, 253, 245)",
+        "toast": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "light permission 380",
+      "ok": true,
+      "value": {
+        "paper": "rgb(255, 253, 245)",
+        "bg": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "disabled": true,
+        "warning": 20,
+        "close": 28,
+        "ok": true,
+        "scroll": "auto"
+      }
+    },
+    {
+      "msg": "light permission 1140",
+      "ok": true,
+      "value": {
+        "paper": "rgb(255, 253, 245)",
+        "bg": "url(\"https://skin.test/assets/journal-add-paper-v129.svg\")",
+        "disabled": true,
+        "warning": 20,
+        "close": 28,
+        "ok": true,
+        "scroll": "auto"
+      }
+    },
+    {
+      "msg": "light settings account",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/account.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"账号与余额\""
+      }
+    },
+    {
+      "msg": "light settings nav",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/account.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"账号与余额\""
+      }
+    },
+    {
+      "msg": "light settings general",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/general.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"通用设置\""
+      }
+    },
+    {
+      "msg": "light settings models",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/models.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"模型\""
+      }
+    },
+    {
+      "msg": "light settings presets",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/presets.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"Agent 预设\""
+      }
+    },
+    {
+      "msg": "light settings plugins",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/plugins.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"内置插件\""
+      }
+    },
+    {
+      "msg": "light settings archive",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/archive.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"已归档会话\""
+      }
+    },
+    {
+      "msg": "light settings web",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/web.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"Web 插件\""
+      }
+    },
+    {
+      "msg": "light settings skins",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/skins.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"皮肤\""
+      }
+    },
+    {
+      "msg": "light settings pets",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/pets.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"宠物\""
+      }
+    },
+    {
+      "msg": "light settings workshop",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/workshop.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"创意工坊\""
+      }
+    },
+    {
+      "msg": "light settings usage",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/usage.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"使用统计\""
+      }
+    },
+    {
+      "msg": "light settings unknown",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "display": "none",
+        "content": "none",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"设置\""
+      }
+    },
+    {
+      "msg": "dark/desktop/expanded decor",
+      "ok": true,
+      "value": "block"
+    },
+    {
+      "msg": "dark/desktop/expanded sidebar has paper/brand",
+      "ok": true,
+      "value": {
+        "decor": "block",
+        "col": "rgb(48, 39, 51)",
+        "bg": "none",
+        "width": "260px",
+        "pointer": "auto",
+        "side": "rgb(48, 39, 51)",
+        "shadow": "none",
+        "toggle": [
+          28,
+          28,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "url(\"https://skin.test/assets/desk/brand.svg\")",
+        "foot": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")",
+        "footDisplay": "block",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(48, 39, 51)",
+        "start": "rgb(48, 39, 51)",
+        "fg": "rgb(79, 41, 75)",
+        "tip": "rgb(241, 234, 241)",
+        "contrast": 10.15
+      }
+    },
+    {
+      "msg": "dark/desktop/expanded foot artwork",
+      "ok": true,
+      "value": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")"
+    },
+    {
+      "msg": "dark/desktop/expanded action strips",
+      "ok": true,
+      "value": [
+        "rgb(48, 39, 51)",
+        "rgb(48, 39, 51)"
+      ]
+    },
+    {
+      "msg": "dark/desktop/expanded tooltip AA",
+      "ok": true,
+      "value": [
+        "rgb(79, 41, 75)",
+        "rgb(241, 234, 241)",
+        10.15
+      ]
+    },
+    {
+      "msg": "dark/desktop/expanded header and headline",
+      "ok": true,
+      "value": [
+        "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")"
+      ]
+    },
+    {
+      "msg": "dark/desktop/collapsed decor",
+      "ok": true,
+      "value": "none"
+    },
+    {
+      "msg": "dark/desktop/collapsed toggle clickable",
+      "ok": true,
+      "value": [
+        28,
+        28,
+        "visible",
+        "auto",
+        true
+      ]
+    },
+    {
+      "msg": "dark/web-all/expanded decor",
+      "ok": true,
+      "value": "block"
+    },
+    {
+      "msg": "dark/web-all/expanded sidebar has paper/brand",
+      "ok": true,
+      "value": {
+        "decor": "block",
+        "col": "rgb(48, 39, 51)",
+        "bg": "none",
+        "width": "320px",
+        "pointer": "auto",
+        "side": "rgb(48, 39, 51)",
+        "shadow": "none",
+        "toggle": [
+          44,
+          44,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "url(\"https://skin.test/assets/desk/brand.svg\")",
+        "foot": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")",
+        "footDisplay": "block",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(48, 39, 51)",
+        "start": "rgb(48, 39, 51)",
+        "fg": "rgb(79, 41, 75)",
+        "tip": "rgb(241, 234, 241)",
+        "contrast": 10.15
+      }
+    },
+    {
+      "msg": "dark/web-all/expanded foot artwork",
+      "ok": true,
+      "value": "url(\"https://skin.test/assets/diy-generated/main-sidebar.svg\")"
+    },
+    {
+      "msg": "dark/web-all/expanded action strips",
+      "ok": true,
+      "value": [
+        "rgb(48, 39, 51)",
+        "rgb(48, 39, 51)"
+      ]
+    },
+    {
+      "msg": "dark/web-all/expanded tooltip AA",
+      "ok": true,
+      "value": [
+        "rgb(79, 41, 75)",
+        "rgb(241, 234, 241)",
+        10.15
+      ]
+    },
+    {
+      "msg": "dark/web-all/expanded header and headline",
+      "ok": true,
+      "value": [
+        "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")"
+      ]
+    },
+    {
+      "msg": "dark/web-all/collapsed decor",
+      "ok": true,
+      "value": "none"
+    },
+    {
+      "msg": "dark/web-all/collapsed 52px transparent rail",
+      "ok": true,
+      "value": {
+        "decor": "none",
+        "col": "rgba(0, 0, 0, 0)",
+        "bg": "none",
+        "width": "52px",
+        "pointer": "none",
+        "side": "rgba(0, 0, 0, 0)",
+        "shadow": "none",
+        "toggle": [
+          44,
+          44,
+          "visible",
+          "auto",
+          true
+        ],
+        "brand": "",
+        "foot": "none",
+        "footDisplay": "inline",
+        "blank": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "headline": "url(\"https://skin.test/assets/journal-hero-sticker-v86.webp\")",
+        "action": "rgb(48, 39, 51)",
+        "start": "rgb(48, 39, 51)",
+        "fg": "rgb(79, 41, 75)",
+        "tip": "rgb(241, 234, 241)",
+        "contrast": 10.15
+      }
+    },
+    {
+      "msg": "dark/web-all/collapsed toggle clickable",
+      "ok": true,
+      "value": [
+        44,
+        44,
+        "visible",
+        "auto",
+        true
+      ]
+    },
+    {
+      "msg": "dark gold",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark active",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark unselected",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark done",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark markdown",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark pdf",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark toast",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark tab",
+      "ok": true,
+      "value": {
+        "initial": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "a": "url(\"https://skin.test/assets/golden-paper-plane-v1.webp\")",
+        "b": "url(\"https://skin.test/assets/sky-blue-paper-plane-v1.webp\")",
+        "hidden": true,
+        "done": "1",
+        "markdown": "url(\"https://skin.test/assets/journal-file-markdown-v152.svg\")",
+        "pdf": "url(\"assets/journal-file-pdf-v152.svg\")",
+        "toastColor": "rgb(66, 47, 65)",
+        "toast": "none",
+        "link": "underline",
+        "other": "none",
+        "tab": "rgb(182, 151, 179) 0px -2px 0px 0px inset"
+      }
+    },
+    {
+      "msg": "dark permission 380",
+      "ok": true,
+      "value": {
+        "paper": "rgb(64, 47, 63)",
+        "bg": "none",
+        "disabled": true,
+        "warning": 20,
+        "close": 28,
+        "ok": true,
+        "scroll": "auto"
+      }
+    },
+    {
+      "msg": "dark permission 1140",
+      "ok": true,
+      "value": {
+        "paper": "rgb(64, 47, 63)",
+        "bg": "none",
+        "disabled": true,
+        "warning": 20,
+        "close": 28,
+        "ok": true,
+        "scroll": "auto"
+      }
+    },
+    {
+      "msg": "dark settings account",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/account.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"账号与余额\""
+      }
+    },
+    {
+      "msg": "dark settings nav",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/account.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"账号与余额\""
+      }
+    },
+    {
+      "msg": "dark settings general",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/general.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"通用设置\""
+      }
+    },
+    {
+      "msg": "dark settings models",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/models.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"模型\""
+      }
+    },
+    {
+      "msg": "dark settings presets",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/presets.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"Agent 预设\""
+      }
+    },
+    {
+      "msg": "dark settings plugins",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/plugins.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"内置插件\""
+      }
+    },
+    {
+      "msg": "dark settings archive",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/archive.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"已归档会话\""
+      }
+    },
+    {
+      "msg": "dark settings web",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/web.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"Web 插件\""
+      }
+    },
+    {
+      "msg": "dark settings skins",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/skins.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"皮肤\""
+      }
+    },
+    {
+      "msg": "dark settings pets",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/pets.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"宠物\""
+      }
+    },
+    {
+      "msg": "dark settings workshop",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/workshop.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"创意工坊\""
+      }
+    },
+    {
+      "msg": "dark settings usage",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/diy-generated/usage.svg\")",
+        "display": "block",
+        "content": "\"\"",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"使用统计\""
+      }
+    },
+    {
+      "msg": "dark settings unknown",
+      "ok": true,
+      "value": {
+        "art": "url(\"https://skin.test/assets/desk/watercolor-vignette.webp\")",
+        "display": "none",
+        "content": "none",
+        "sidebar": "url(\"https://skin.test/assets/diy-generated/settings-sidebar.svg\")",
+        "sidebarDisplay": "block",
+        "title": "\"设置\""
+      }
+    }
+  ],
+  "errors": [],
+  "transformedHash": "00dba7ae882879c24771163033c71e256e158429d17dcf3a3af0b6ccc1994081",
+  "passed": 80
+}
